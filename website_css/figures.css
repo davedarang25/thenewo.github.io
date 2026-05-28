@@ -1,0 +1,457 @@
+/* ─── PAGE HEADER ─── */
+.page-header {
+  position: relative;
+  z-index: 1;
+  padding: 4rem 3rem 0;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.breadcrumb {
+  font-family: var(--font-display);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-bottom: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.breadcrumb a {
+  color: var(--text-dim);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.breadcrumb a:hover { color: var(--gold); }
+.breadcrumb-sep { color: var(--text-dim); opacity: 0.4; }
+.breadcrumb-cur { color: var(--text-sec); }
+
+.page-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  color: var(--text-prim);
+  line-height: 1.1;
+  margin-bottom: 0.6rem;
+  letter-spacing: -0.01em;
+}
+
+.page-title .accent { color: var(--gold); }
+
+.page-subtitle {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--text-sec);
+  font-weight: 300;
+  max-width: 620px;
+  margin-bottom: 2.5rem;
+}
+
+/* ─── CONTROLS BAR ─── */
+.controls-bar {
+  position: relative;
+  z-index: 1;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 3rem 0;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.search-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0 14px;
+  height: 40px;
+  width: 280px;
+  transition: border-color 0.2s;
+}
+
+.search-field:focus-within { border-color: var(--gold-dim); }
+
+.search-field input {
+  background: none;
+  border: none;
+  outline: none;
+  color: var(--text-prim);
+  font-family: var(--font-body);
+  font-size: 15px;
+  width: 100%;
+}
+
+.search-field input::placeholder { color: var(--text-dim); }
+.sf-icon { color: var(--text-dim); font-size: 14px; flex-shrink: 0; }
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter-label {
+  font-family: var(--font-display);
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+
+.filter-select {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text-sec);
+  font-family: var(--font-display);
+  font-size: 0.65rem;
+  letter-spacing: 0.06em;
+  padding: 0 28px 0 10px;
+  height: 40px;
+  cursor: pointer;
+  outline: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%235a4f40'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  transition: border-color 0.2s;
+}
+
+.filter-select:focus { border-color: var(--gold-dim); }
+
+.results-count {
+  margin-left: auto;
+  font-family: var(--font-display);
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.results-count span { color: var(--gold); }
+
+/* ─── SEASON TABS ─── */
+.season-tabs-wrap {
+  position: relative;
+  z-index: 1;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 3rem 0;
+}
+
+.season-tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 2.5rem;
+}
+
+.season-tab {
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  padding: 0.9rem 1.6rem;
+  cursor: pointer;
+  border: none;
+  background: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  transition: color 0.2s, border-color 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.season-tab:hover { color: var(--text-sec); }
+
+.season-tab.active {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+
+.tab-badge {
+  font-size: 0.55rem;
+  padding: 2px 6px;
+  border-radius: 20px;
+  background: rgba(201,168,76,0.12);
+  color: var(--gold-dim);
+  border: 1px solid rgba(201,168,76,0.2);
+  font-weight: 700;
+}
+
+.season-tab.active .tab-badge {
+  background: rgba(201,168,76,0.2);
+  color: var(--gold);
+  border-color: var(--gold-dim);
+}
+
+/* ─── FIGURE CARDS GRID ─── */
+.figures-section {
+  position: relative;
+  z-index: 1;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 3rem 4rem;
+}
+
+.figure-portrait {
+  width: 100%;
+  aspect-ratio: 3/2;
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-surface);
+  flex-shrink: 0;
+  /* Ensure centering for the image container */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.figure-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;      /* Fills the box while maintaining ratio */
+  object-position: top center; /* Forces the center of the image to be the focal point */
+  display: block;
+}
+
+.figure-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures the image fills the space while maintaining aspect ratio */
+  object-position: center; /* This explicitly centers the image content */
+}
+
+/* Optional: Keep this if you want the subtle dark gradient at the bottom */
+.figure-portrait::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 40%;
+  background: linear-gradient(to top, var(--bg-card), transparent);
+  pointer-events: none; /* Allows the image to be the interactive part */
+}
+
+/* Ensure initials stay on top */
+.figure-initials {
+  z-index: 1;
+}
+
+.season-block { display: none; }
+.season-block.visible { display: block; }
+
+.season-heading {
+  font-family: var(--font-display);
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.season-heading::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.figures-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.2rem;
+  margin-bottom: 3rem;
+}
+
+.figure-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+
+.figure-card:hover {
+  border-color: var(--gold-dim);
+  transform: translateY(-2px);
+}
+
+.figure-portrait {
+  width: 100%;
+  aspect-ratio: 3/2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-surface);
+  flex-shrink: 0;
+}
+
+.figure-initials {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--gold-dim);
+  letter-spacing: 0.05em;
+  z-index: 1;
+  position: relative;
+}
+
+.figure-portrait::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 80% 80% at 50% 60%, var(--portrait-glow, rgba(201,168,76,0.08)) 0%, transparent 70%);
+}
+
+.figure-portrait::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 40%;
+  background: linear-gradient(to top, var(--bg-card), transparent);
+}
+
+.figure-body {
+  padding: 1rem 1.1rem 1.1rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.figure-role {
+  font-family: var(--font-display);
+  font-size: 0.55rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-bottom: 0.3rem;
+}
+
+.figure-name {
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-prim);
+  line-height: 1.3;
+  margin-bottom: 0.5rem;
+  transition: color 0.2s;
+}
+
+.figure-card:hover .figure-name { color: var(--gold); }
+
+.figure-desc {
+  font-size: 0.82rem;
+  font-style: italic;
+  color: var(--text-sec);
+  line-height: 1.5;
+  flex: 1;
+  margin-bottom: 0.8rem;
+}
+
+.figure-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--border);
+  padding-top: 0.7rem;
+  margin-top: auto;
+}
+
+.figure-seasons {
+  display: flex;
+  gap: 4px;
+}
+
+.season-pip {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1px solid var(--border-bright);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 0.5rem;
+  font-weight: 700;
+  color: var(--text-dim);
+}
+
+.season-pip.active {
+  background: rgba(201,168,76,0.15);
+  border-color: var(--gold-dim);
+  color: var(--gold);
+}
+
+.figure-status {
+  font-family: var(--font-display);
+  font-size: 0.52rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 2px;
+}
+
+.status-alive {
+  background: rgba(58,107,92,0.2);
+  color: #6bbfa4;
+  border: 1px solid rgba(58,107,92,0.4);
+}
+
+.status-deceased {
+  background: rgba(139,26,26,0.2);
+  color: #c44;
+  border: 1px solid rgba(139,26,26,0.4);
+}
+
+.status-unknown {
+  background: rgba(90,79,64,0.2);
+  color: var(--text-dim);
+  border: 1px solid var(--border);
+}
+
+/* ─── EMPTY STATE ─── */
+.empty-state {
+  text-align: center;
+  padding: 5rem 2rem;
+  display: none;
+}
+
+.empty-state.visible { display: block; }
+
+.empty-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  opacity: 0.3;
+}
+
+.empty-state p {
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+/* ─── NO RESULTS HIDDEN ─── */
+.figure-card.hidden { display: none; }

@@ -1,0 +1,65 @@
+/* ─── LORE PAGE SPECIFIC STYLES ─── */
+.lore-page {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.page-header {
+  max-width: 1280px;
+  margin: 0 auto 4rem;
+  padding: 0 3rem;
+}
+
+.page-title {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--text-prim);
+  margin-bottom: 1rem;
+}
+
+.page-title .accent { color: var(--gold); }
+
+.page-subtitle {
+  font-size: 1.2rem;
+  color: var(--text-sec);
+  font-style: italic;
+  max-width: 600px;
+}
+
+.lore-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+/* Ensure the links behave like cards */
+.lore-entry {
+  display: block;
+  text-decoration: none;
+  background: var(--bg-card);
+  padding: 2rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  transition: border-color 0.2s;
+}
+
+/* Maintain hover effects and link colors */
+.lore-entry:hover {
+  border-color: var(--gold-dim);
+}
+
+.lore-entry h3 {
+  color: var(--text-prim); /* Ensures the link doesn't turn blue/default */
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem;
+}
+
+.lore-entry p {
+  color: var(--text-sec);
+  font-size: 1rem;
+  line-height: 1.6;
+}
