@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Countries — TNWO Wiki</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../website_css/index.css">
+<link rel="stylesheet" href="../website_css/countries.css">
+</head>
+<body>
+
+<!-- TOPBAR -->
+<header class="topbar">
+  <a href="../website_html/index.html" class="site-logo">
+    <div class="logo-rune">⬡</div>
+    The New World Order Wiki
+  </a>
+  <nav>
+    <a href="../website_html/index.html">Home</a>
+    <a href="../website_html/lore.html">Lore</a>
+    <a href="../website_html/figures.html">Figures</a>
+    <a href="../website_html/countries.html" class="active">Countries</a>
+    <a href="../website_html/events.html">Events</a>
+    <a href="../website_html/community.html">Community</a>
+  </nav>
+  <div class="topbar-search">
+    <span class="search-icon">⌕</span>
+    <input type="text" placeholder="Search the wiki…" />
+  </div>
+</header>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="breadcrumb">
+    <a href="../website_html/index.html">Home</a>
+    <span class="breadcrumb-sep">›</span>
+    <span class="breadcrumb-cur">Countries</span>
+  </div>
+  <h1 class="page-title">Sovereign &amp; <span class="accent">Nations</span></h1>
+  <p class="page-subtitle">
+    An overview of the powers, alliances, and territories that shape the geopolitical map of the New World Order.
+  </p>
+</div>
+
+<!-- CONTROLS BAR -->
+<div class="controls-bar">
+  <div class="search-field">
+    <span class="sf-icon">⌕</span>
+    <input type="text" id="countrySearch" placeholder="Search countries…" />
+  </div>
+  <div class="filter-group">
+    <span class="filter-label">Government</span>
+    <select class="filter-select" id="governmentFilter">
+      <option value="all">All Types</option>
+      <option value="republic">Republic</option>
+      <option value="communist">Communist</option>
+      <option value="monarchy">Monarchy</option>
+      <option value="theocracy">Theocracy</option>
+      <option value="dictatorship">Dictatorship</option>
+      <option value="democracy">Democracy</option>
+    </select>
+  </div>
+  <div class="filter-group">
+    <span class="filter-label">Status</span>
+    <select class="filter-select" id="statusFilter">
+      <option value="all">All</option>
+      <option value="superpower">Superpower</option>
+      <option value="stable">Stable</option>
+      <option value="dissolved">Dissolved</option>
+      <option value="active">Active</option>
+    </select>
+  </div>
+  <div class="results-count">Showing <span id="countDisplay">0</span> countries</div>
+</div>
+
+<!-- SEASON TABS -->
+<div class="season-tabs-wrap">
+  <div class="season-tabs">
+    <button class="season-tab active" data-season="all">
+      All Seasons
+      <span class="tab-badge" id="badge-all">0</span>
+    </button>
+    <button class="season-tab" data-season="s1">
+      Season 1
+      <span class="tab-badge" id="badge-s1">0</span>
+    </button>
+    <button class="season-tab" data-season="s2">
+      Season 2
+      <span class="tab-badge" id="badge-s2">0</span>
+    </button>
+    <button class="season-tab" data-season="s3">
+      Season 3
+      <span class="tab-badge" id="badge-s3">0</span>
+    </button>
+  </div>
+</div>
+
+<!-- COUNTRIES GRID -->
+<div class="figures-section">
+  <div id="allGrid">
+
+    <!-- SEASON 1 GROUP -->
+    <div class="season-heading" id="s1-label">Season 1 — Heightened Tensions (2020–2047)</div>
+    <div class="figures-grid">
+
+      <a href="nation_link.html" class="figure-card"
+         data-seasons="s1 s2 s3"
+         data-gov="republic"
+         data-status="stable"
+         data-name="United States of America">
+        <div class="figure-portrait" style="--portrait-glow:rgba(74,90,139,0.15);">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg" alt="United States of America" class="figure-img">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Federal Presidential · Stable</div>
+          <div class="figure-name">United States of America</div>
+          <p class="figure-desc">Brief description of the nation's geopolitical role.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Superpower</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="nation_link.html" class="figure-card"
+         data-seasons="s1 s2 s3"
+         data-gov="communist"
+         data-status="stable"
+         data-name="People's Republic of China">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.15);">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_the_People%27s_Republic_of_China.svg" alt="People's Republic of China" class="figure-img">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Federal Communist · Stable</div>
+          <div class="figure-name">People's Republic of China</div>
+          <p class="figure-desc">Brief description of the nation's geopolitical role.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Superpower</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- SEASON 2 GROUP -->
+    <div class="season-heading" id="s2-label">Season 2 — Great Powers (2047–2065)</div>
+    <div class="figures-grid">
+
+      <a href="#" class="figure-card"
+         data-seasons="s2 s3"
+         data-gov="republic"
+         data-status="stable"
+         data-name="United States of America">
+        <div class="figure-portrait" style="--portrait-glow:rgba(74,90,139,0.15);">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg" alt="United States of America" class="figure-img">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Federal Presidential · Stable</div>
+          <div class="figure-name">United States of America</div>
+          <p class="figure-desc">Brief description of the nation's geopolitical role.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Superpower</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="figure-card"
+         data-seasons="s2 s3"
+         data-gov="communist"
+         data-status="stable"
+         data-name="People's Republic of China">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.15);">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_the_People%27s_Republic_of_China.svg" alt="People's Republic of China" class="figure-img">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Federal Communist · Stable</div>
+          <div class="figure-name">People's Republic of China</div>
+          <p class="figure-desc">Brief description of the nation's geopolitical role.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Superpower</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="figure-card"
+         data-seasons="s2"
+         data-gov="dictatorship"
+         data-status="dissolved"
+         data-name="Empire of the Rising Sun">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.15);">
+          <img src="https://static.wikia.nocookie.net/cnc_gamepedia_en/images/8/83/Empire_of_the_Rising_Sun_flag.svg/revision/latest?cb=20251122085211" alt="Empire of the Rising Sun" class="figure-img">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Matriachal Dictatorship · Dissolved</div>
+          <div class="figure-name">Empire of the Rising Sun</div>
+          <p class="figure-desc">Brief description of the nation's geopolitical role.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-deceased">Dissolved</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="figure-card"
+         data-seasons="s2"
+         data-gov="dictatorship"
+         data-status="dissolved"
+         data-name="Snitchers Socialist Republic of Russia">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.15);">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Flag_of_the_Serbian_Empire%2C_reconstruction.svg" alt="Snitchers Socialist Republic of Russia" class="figure-img">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Totalitarian Dictatorship · Dissolved</div>
+          <div class="figure-name">Snitchers Socialist Republic of Russia</div>
+          <p class="figure-desc">Brief description of the nation's geopolitical role.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-deceased">Dissolved</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- SEASON 3 GROUP -->
+    <div class="season-heading" id="s3-label">Season 3 — The New Order (2065–present)</div>
+    <div class="figures-grid">
+
+      <a href="#" class="figure-card"
+         data-seasons="s3"
+         data-gov="republic"
+         data-status="superpower"
+         data-name="United States of America">
+        <div class="figure-portrait" style="--portrait-glow:rgba(74,90,139,0.15);">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Flag_of_the_United_States_%28DDD-F-416E_specifications%29.svg" alt="United States of America" class="figure-img">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Federal Presidential · Superpower</div>
+          <div class="figure-name">United States of America</div>
+          <p class="figure-desc">Brief description of the nation's geopolitical role.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Superpower</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="figure-card"
+         data-seasons="s3"
+         data-gov="communist"
+         data-status="superpower"
+         data-name="People's Republic of China">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.15);">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_the_People%27s_Republic_of_China.svg" alt="People's Republic of China" class="figure-img">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Federal Communist · Superpower</div>
+          <div class="figure-name">People's Republic of China</div>
+          <p class="figure-desc">Brief description of the nation's geopolitical role.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Superpower</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="figure-card"
+         data-seasons="s3"
+         data-gov="democracy"
+         data-status="superpower"
+         data-name="Federal Republic of Germany">
+        <div class="figure-portrait" style="--portrait-glow:rgba(201,168,76,0.12);">
+          <img src="https://upload.wikimedia.org/wikipedia/en/b/ba/Flag_of_Germany.svg" alt="Federal Republic of Germany" class="figure-img">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Federal Parliamentary · Superpower</div>
+          <div class="figure-name">Federal Republic of Germany</div>
+          <p class="figure-desc">Brief description of the nation's geopolitical role.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Superpower</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="figure-card"
+         data-seasons="s3"
+         data-gov="dictatorship"
+         data-status="superpower"
+         data-name="Marjinelist Russia">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.2);">
+          <img src="https://static.wikia.nocookie.net/althistory/images/e/e9/Flag_of_the_Russian_Imperial_Republic.svg/revision/latest?cb=20150809033050" alt="Marjinelist Russia" class="figure-img">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Marjinelist Dictatorship · Superpower</div>
+          <div class="figure-name">Marjinelist Russia</div>
+          <p class="figure-desc">Brief description of the nation's geopolitical role.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Superpower</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- EMPTY STATE -->
+  <div class="empty-state" id="emptyState">
+    <div class="empty-icon">⬡</div>
+    <p>No countries match your search</p>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">TNWO Wiki</div>
+  <div class="footer-links">
+    <a href="#">About</a>
+    <a href="#">Rules</a>
+    <a href="#">Contact</a>
+    <a href="#">Discord</a>
+  </div>
+  <div class="footer-copy">The New World Order — a futurist series by RugbyBoy. Fan wiki.</div>
+</footer>
+
+<script>
+  const tabs = document.querySelectorAll('.season-tab');
+  const cards = document.querySelectorAll('.figure-card');
+  const searchInput = document.getElementById('countrySearch');
+  const governmentFilter = document.getElementById('governmentFilter');
+  const statusFilter = document.getElementById('statusFilter');
+  const countDisplay = document.getElementById('countDisplay');
+  const emptyState = document.getElementById('emptyState');
+  const s1Label = document.getElementById('s1-label');
+  const s2Label = document.getElementById('s2-label');
+  const s3Label = document.getElementById('s3-label');
+
+  let activeSeason = 'all';
+
+  function getVisibleCards() {
+    return Array.from(cards).filter(c => !c.classList.contains('hidden'));
+  }
+
+  function updateCount() {
+    const visible = getVisibleCards().length;
+    countDisplay.textContent = visible;
+    emptyState.classList.toggle('visible', visible === 0);
+  }
+
+  function updateSectionLabels() {
+    if (activeSeason === 'all') {
+      s1Label.style.display = '';
+      s2Label.style.display = '';
+      s3Label.style.display = '';
+    } else {
+      s1Label.style.display = activeSeason === 's1' ? '' : 'none';
+      s2Label.style.display = activeSeason === 's2' ? '' : 'none';
+      s3Label.style.display = activeSeason === 's3' ? '' : 'none';
+    }
+  }
+
+  function applyFilters() {
+    const search = searchInput.value.toLowerCase();
+    const gov = governmentFilter.value;
+    const status = statusFilter.value;
+
+    cards.forEach(card => {
+      const seasons  = card.dataset.seasons  || '';
+      const cardGov  = card.dataset.gov      || '';
+      const cardStat = card.dataset.status   || '';
+      const cardName = (card.dataset.name    || '').toLowerCase();
+      const cardDesc = (card.querySelector('.figure-desc') || {}).textContent?.toLowerCase() || '';
+
+      const matchesSeason = activeSeason === 'all' || seasons.includes(activeSeason);
+      const matchesGov    = gov    === 'all' || cardGov  === gov;
+      const matchesStatus = status === 'all' || cardStat === status;
+      const matchesSearch = !search || cardName.includes(search) || cardDesc.includes(search);
+
+      card.classList.toggle('hidden', !(matchesSeason && matchesGov && matchesStatus && matchesSearch));
+    });
+
+    updateCount();
+    updateSectionLabels();
+    updateTabBadges();
+  }
+
+  function updateTabBadges() {
+    const seasons = ['s1', 's2', 's3'];
+    const search  = searchInput.value.toLowerCase();
+    const gov     = governmentFilter.value;
+    const status  = statusFilter.value;
+
+    const totalVisible = Array.from(cards).filter(c => {
+      const cardGov  = c.dataset.gov    || '';
+      const cardStat = c.dataset.status || '';
+      const name     = (c.dataset.name  || '').toLowerCase();
+      const desc     = (c.querySelector('.figure-desc') || {}).textContent?.toLowerCase() || '';
+      return (gov    === 'all' || cardGov  === gov)
+          && (status === 'all' || cardStat === status)
+          && (!search || name.includes(search) || desc.includes(search));
+    }).length;
+    document.getElementById('badge-all').textContent = totalVisible;
+
+    seasons.forEach(s => {
+      const count = Array.from(cards).filter(c => {
+        const cardSeasons = c.dataset.seasons || '';
+        const cardGov     = c.dataset.gov     || '';
+        const cardStat    = c.dataset.status  || '';
+        const name        = (c.dataset.name   || '').toLowerCase();
+        const desc        = (c.querySelector('.figure-desc') || {}).textContent?.toLowerCase() || '';
+        return cardSeasons.includes(s)
+            && (gov    === 'all' || cardGov  === gov)
+            && (status === 'all' || cardStat === status)
+            && (!search || name.includes(search) || desc.includes(search));
+      }).length;
+      document.getElementById('badge-' + s).textContent = count;
+    });
+  }
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      activeSeason = tab.dataset.season;
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilters);
+  governmentFilter.addEventListener('change', applyFilters);
+  statusFilter.addEventListener('change', applyFilters);
+
+  // Init counts on load
+  applyFilters();
+</script>
+
+</body>
+</html>
