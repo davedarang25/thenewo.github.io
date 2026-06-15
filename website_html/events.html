@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Events — TNWO Wiki</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../website_css/index.css">
+<link rel="stylesheet" href="../website_css/events.css">
+</head>
+<body>
+
+<!-- TOPBAR -->
+<header class="topbar">
+  <a href="../website_html/index.html" class="site-logo">
+    <div class="logo-rune">⬡</div>
+    The New World Order Wiki
+  </a>
+  <nav>
+    <a href="../website_html/index.html">Home</a>
+    <a href="../website_html/lore.html">Lore</a>
+    <a href="../website_html/figures.html">Figures</a>
+    <a href="../website_html/countries.html">Countries</a>
+    <a href="../website_html/events.html" class="active">Events</a>
+    <a href="../website_html/community.html">Community</a>
+  </nav>
+  <div class="topbar-search">
+    <span class="search-icon">⌕</span>
+    <input type="text" placeholder="Search the wiki…" />
+  </div>
+</header>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="breadcrumb">
+    <a href="../website_html/index.html">Home</a>
+    <span class="breadcrumb-sep">›</span>
+    <span class="breadcrumb-cur">Events</span>
+  </div>
+  <h1 class="page-title">Historical <span class="accent">Events</span></h1>
+  <p class="page-subtitle">
+    From catastrophic world wars and systemic collapses to political scandals, foundational elections, and revolutionary coups—explore the critical turning points of the New World Order.
+  </p>
+</div>
+
+<!-- CONTROLS BAR -->
+<div class="controls-bar">
+  <div class="search-field">
+    <span class="sf-icon">⌕</span>
+    <input type="text" id="eventSearch" placeholder="Search events…" />
+  </div>
+  <div class="filter-group">
+    <span class="filter-label">Type</span>
+    <select class="filter-select" id="typeFilter">
+      <option value="all">All Types</option>
+      <option value="war">War / Conflict</option>
+      <option value="coup">Coup / Revolution</option>
+      <option value="election">Election</option>
+      <option value="treaty">Treaty / Accord</option>
+      <option value="crisis">Crisis</option>
+      <option value="scandal">Scandal</option>
+    </select>
+  </div>
+  <div class="filter-group">
+    <span class="filter-label">Region</span>
+    <select class="filter-select" id="regionFilter">
+      <option value="all">All Regions</option>
+      <option value="global">Global</option>
+      <option value="americas">Americas</option>
+      <option value="europe">Europe</option>
+      <option value="asia">Asia-Pacific</option>
+      <option value="africa">Africa</option>
+    </select>
+  </div>
+  <div class="results-count">Showing <span id="countDisplay">15</span> events</div>
+</div>
+
+<!-- SEASON TABS -->
+<div class="season-tabs-wrap">
+  <div class="season-tabs">
+    <button class="season-tab active" data-season="all">
+      All Seasons
+      <span class="tab-badge" id="badge-all">15</span>
+    </button>
+    <button class="season-tab" data-season="s1">
+      Season 1
+      <span class="tab-badge" id="badge-s1">5</span>
+    </button>
+    <button class="season-tab" data-season="s2">
+      Season 2
+      <span class="tab-badge" id="badge-s2">5</span>
+    </button>
+    <button class="season-tab" data-season="s3">
+      Season 3
+      <span class="tab-badge" id="badge-s3">5</span>
+    </button>
+  </div>
+</div>
+
+<!-- EVENTS GRID -->
+<div class="events-section">
+  <div id="allGrid">
+
+    <!-- SEASON 1 GROUP -->
+    <div class="season-heading" id="s1-label">Season 1 — Heightened Tensions (2020–2147)</div>
+    <div class="events-grid">
+
+      <a href="#" class="event-card" data-seasons="s1" data-type="war" data-region="europe" data-name="The Second Cold War">
+        <div class="event-portrait" style="--portrait-glow:rgba(139,26,26,0.15);">
+          <span class="event-initials">CW2</span>
+        </div>
+        <div class="event-body">
+          <div class="event-meta">War · Europe</div>
+          <div class="event-name">The Second Cold War</div>
+          <p class="event-desc">A prolonged era of geopolitical fracturing triggered by aggressive Russian territorial expansion across Eastern Europe under Viktor Harlan.</p>
+          <div class="event-footer">
+            <span class="event-date">2020 – 2147</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="event-card" data-seasons="s1" data-type="election" data-region="americas" data-name="2028 US Presidential Election">
+        <div class="event-portrait" style="--portrait-glow:rgba(201,168,76,0.15);">
+          <span class="event-initials">US28</span>
+        </div>
+        <div class="event-body">
+          <div class="event-meta">Election · Americas</div>
+          <div class="event-name">2028 US Presidential Election</div>
+          <p class="event-desc">A highly polarized election cycle that saw the historic ascension of Elena Vasquez to the presidency on a platform of global reconciliation.</p>
+          <div class="event-footer">
+            <span class="event-date">2028</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="event-card" data-seasons="s1" data-type="crisis" data-region="asia" data-name="The Taiwan Crisis">
+        <div class="event-portrait" style="--portrait-glow:rgba(74,90,139,0.15);">
+          <span class="event-initials">TC</span>
+        </div>
+        <div class="event-body">
+          <div class="event-meta">Crisis · Asia-Pacific</div>
+          <div class="event-name">The Taiwan Crisis</div>
+          <p class="event-desc">Naval flashpoint in the Pacific that gave rise to the South China Sea Doctrine, overseen by the Strategic Fleet under General Cai Wenzhao.</p>
+          <div class="event-footer">
+            <span class="event-date">Season 1 Era</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="event-card" data-seasons="s1" data-type="treaty" data-region="americas" data-name="Buenos Aires Accord">
+        <div class="event-portrait" style="--portrait-glow:rgba(58,107,92,0.15);">
+          <span class="event-initials">BA</span>
+        </div>
+        <div class="event-body">
+          <div class="event-meta">Treaty · Americas</div>
+          <div class="event-name">Buenos Aires Accord</div>
+          <p class="event-desc">A historic international peace framework brokered by USA President Elena Vasquez shortly before her tragic assassination in 2031.</p>
+          <div class="event-footer">
+            <span class="event-date">2031</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="event-card" data-seasons="s1" data-type="crisis" data-region="asia" data-name="North Korean Collapse">
+        <div class="event-portrait" style="--portrait-glow:rgba(90,79,64,0.15);">
+          <span class="event-initials">NK</span>
+        </div>
+        <div class="event-body">
+          <div class="event-meta">Crisis · Asia-Pacific</div>
+          <div class="event-name">North Korean Collapse</div>
+          <p class="event-desc">The sudden infrastructural and political degradation of the regime, resulting in the chaotic Tokyo Partition Agreement negotiations.</p>
+          <div class="event-footer">
+            <span class="event-date">2038</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- SEASON 2 GROUP -->
+    <div class="season-heading" id="s2-label">Season 2 — Great Powers (2022–2201)</div>
+    <div class="events-grid">
+
+      <a href="#" class="event-card" data-seasons="s2" data-type="war" data-region="global" data-name="World War III">
+        <div class="event-portrait" style="--portrait-glow:rgba(139,26,26,0.2);">
+          <span class="event-initials">WW3</span>
+        </div>
+        <div class="event-body">
+          <div class="event-meta">War · Global</div>
+          <div class="event-name">World War III</div>
+          <p class="event-desc">A devastating global collision defining late 21st-century politics, concluding with the defeat and collapse of the Baranda dynasty in China.</p>
+          <div class="event-footer">
+            <span class="event-date">Late 21st Century</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="event-card" data-seasons="s2" data-type="war" data-region="americas" data-name="The Second American Civil War">
+        <div class="event-portrait" style="--portrait-glow:rgba(58,107,92,0.15);">
+          <span class="event-initials">ACW</span>
+        </div>
+        <div class="event-body">
+          <div class="event-meta">War · Americas</div>
+          <div class="event-name">The 2nd American Civil War</div>
+          <p class="event-desc">Internal fragmentation that reshaped domestic authority, paving the path for the three-decade presidency of strongman Clark Darang I.</p>
+          <div class="event-footer">
+            <span class="event-date">Pre-WWIII Era</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="event-card" data-seasons="s2" data-type="war" data-region="global" data-name="World War IV">
+        <div class="event-portrait" style="--portrait-glow:rgba(201,168,76,0.15);">
+          <span class="event-initials">WW4</span>
+        </div>
+        <div class="event-body">
+          <div class="event-meta">War · Global</div>
+          <div class="event-name">World War IV</div>
+          <p class="event-desc">A severe mid-22nd-century conflict managed by wartime leaders including PM Jude Janssen Ambata and US President Clark Darang IV.</p>
+          <div class="event-footer">
+            <span class="event-date">Mid-22nd Century</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="../website_html/2158-Chinese-presidential-(s2).html" class="event-card" data-seasons="s2" data-type="election" data-region="asia" data-name="2158 Chinese presidential election (Season 2)">
+        <div class="event-portrait" style="--portrait-glow:rgba(74,90,139,0.15);">
+            <img src="../../website_image/bawalan.jpg" alt="Zenia Peruda" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="event-body">
+          <div class="event-meta">Election · Asia-Pacific</div>
+          <div class="event-name">2158 Chinese presidential election (Season 2)</div>
+
+          <p class="event-desc">
+            A indirect presidential elections were held in China on 12 May 2158 to elect president, 
+            incumbent president Jayzelle Bawalan was re-elected for a seventh five year term under 
+            the Jayzellenist Flirty regime during the height of the Malandi scandal as well as 
+            her last term as president until her resignation on December 2160.
+          </p>
+          <div class="event-footer">
+            <span class="event-date">Season 2 Era</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="event-card" data-seasons="s2" data-type="scandal" data-region="asia" data-name="The Flirty Scandal">
+        <div class="event-portrait" style="--portrait-glow:rgba(139,26,26,0.12);">
+          <span class="event-initials">FS</span>
+        </div>
+        <div class="event-body">
+          <div class="event-meta">Scandal · Asia-Pacific</div>
+          <div class="event-name">The Chinese Flirty Scandal</div>
+          <p class="event-desc">A massive political and personal controversy that deeply rocked modern Chinese administration during the tenure of President Jayzelle Bawalan.</p>
+          <div class="event-footer">
+            <span class="event-date">Season 2 Era</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- SEASON 3 GROUP -->
+    <div class="season-heading" id="s3-label">Season 3 — The New Order (2025 – present)</div>
+    <div class="events-grid">
+
+      <a href="#" class="event-card" data-seasons="s3" data-type="coup" data-region="europe" data-name="The Red October Coup">
+        <div class="event-portrait" style="--portrait-glow:rgba(139,26,26,0.25);">
+          <span class="event-initials">RO</span>
+        </div>
+        <div class="event-body">
+          <div class="event-meta">Coup · Europe</div>
+          <div class="event-name">The Red October Coup</div>
+          <p class="event-desc">The armed overthrow of Mark Tagab's post-Soviet government by Marjinel Abante, setting up his autocratic ascension to Russian Tsar.</p>
+          <div class="event-footer">
+            <span class="event-date">2084</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="event-card" data-seasons="s3" data-type="crisis" data-region="europe" data-name="Rise of the Thirst Trappers">
+        <div class="event-portrait" style="--portrait-glow:rgba(201,168,76,0.12);">
+          <span class="event-initials">TT</span>
+        </div>
+        <div class="event-body">
+          <div class="event-meta">Crisis · Europe</div>
+          <div class="event-name">Rise of the Thirst Trappers</div>
+          <p class="event-desc">An institutional tipping point that effectively disabled the Russian state apparatus and brought about the downfall of President Tagab.</p>
+          <div class="event-footer">
+            <span class="event-date">2084</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="event-card" data-seasons="s3" data-type="war" data-region="global" data-name="World War III">
+        <div class="event-portrait" style="--portrait-glow:rgba(58,107,92,0.15);">
+          <span class="event-initials">WWIII</span>
+        </div>
+        <div class="event-body">
+          <div class="event-meta">War · Global</div>
+          <div class="event-name">World War III</div>
+          <p class="event-desc"> 
+            World War III was a global conflict between the two coalitions the Belgium Coalition (lead by NATO and non members) and
+            the Marjinel-Zenia Bloc, nearly all of the world's country participated, conventional and cyberwarfare was widely used,
+            nuclear became a secondary option on both sides.
+            .
+        </p>
+          <div class="event-footer">
+            <span class="event-date">2092 - 2097</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="event-card" data-seasons="s3" data-type="election" data-region="asia" data-name="2098 Chinese presidential election">
+        <div class="event-portrait" style="--portrait-glow:rgba(58,107,92,0.2);">
+            <img src="../../website_image/peruda.jpg" alt="Zenia Peruda" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="event-body">
+          <div class="event-meta">Election · Asia-Pacific</div>
+          <div class="event-name">2098 Chinese presidential election</div>
+          <p class="event-desc">
+            Presidential elections were held in China on 9 January to 10 February 2098 to elect the president of China.
+            and as well as the third direct presidential election held, with the candidate primarly Zenia Peruda of the Communist Party
+            defeated former premier Sofia Donayre of the Kuomintang.
+          </p>
+          <div class="event-footer">
+            <span class="event-date">2098</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="../website_html/2096-US-presidential.html" class="event-card" data-seasons="s3" data-type="election" data-region="americas" data-name="2096 United States presidential election">
+        <div class="event-portrait" style="--portrait-glow:rgba(90,79,64,0.2);">
+            <img src="../../website_image/2096_presidential_election.png" alt="2096 United States presidential election" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="event-body">
+          <div class="event-meta">Election · Americas</div>
+          <div class="event-name">2096 United States presidential election</div>
+          <p class="event-desc">
+            Presidential elections were held in the United States on 8 November 2096. The Republican ticket of incumbent
+            president Clark David Darang and vice president Julius Miguel Ditan Jr defeated Thrist Trap candidate Aundreka Perez and
+            Democratic candidate Jed Cruz.
+        </p>
+          <div class="event-footer">
+            <span class="event-date">2096</span>
+          </div>
+        </div>
+      </a>
+
+    <a href="#" class="event-card" data-seasons="s3" data-type="election" data-region="europe" data-name="2098 Khandle German federal election">
+        <div class="event-portrait" style="--portrait-glow:rgba(90,79,64,0.2);">
+            <img src="../website_image/campaign-casiano, 2098.jpg" alt="Rizel Casiano, 2098" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="event-body">
+          <div class="event-meta">Election · Eurpe</div>
+          <div class="event-name">2098 Khandle German federal election</div>
+          <p class="event-desc">
+            A federal election were held in Khandle Germany on 1 March to 3 March 2098 to elect members of the Bundestag, 
+            this is the first election since 1987 that a divided Germany will held it's election.
+        </p>
+          <div class="event-footer">
+            <span class="event-date">2098</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- EMPTY STATE -->
+  <div class="empty-state" id="emptyState">
+    <div class="empty-icon">⬡</div>
+    <p>No historical events match your filters</p>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">TNWO Wiki</div>
+  <div class="footer-links">
+    <a href="#">About</a>
+    <a href="#">Rules</a>
+    <a href="#">Contact</a>
+    <a href="#">Discord</a>
+  </div>
+  <div class="footer-copy">The New World Order — a futurist series by RugbyBoy. Fan wiki.</div>
+</footer>
+
+<script>
+  const tabs = document.querySelectorAll('.season-tab');
+  const cards = document.querySelectorAll('.event-card');
+  const searchInput = document.getElementById('eventSearch');
+  const typeFilter = document.getElementById('typeFilter');
+  const regionFilter = document.getElementById('regionFilter');
+  const countDisplay = document.getElementById('countDisplay');
+  const emptyState = document.getElementById('emptyState');
+  const s1Label = document.getElementById('s1-label');
+  const s2Label = document.getElementById('s2-label');
+  const s3Label = document.getElementById('s3-label');
+
+  let activeSeason = 'all';
+
+  function getVisibleCards() {
+    return Array.from(cards).filter(c => !c.classList.contains('hidden'));
+  }
+
+  function updateCount() {
+    const visible = getVisibleCards().length;
+    countDisplay.textContent = visible;
+    emptyState.classList.toggle('visible', visible === 0);
+  }
+
+  function updateSectionLabels() {
+    if (activeSeason === 'all') {
+      s1Label.style.display = '';
+      s2Label.style.display = '';
+      s3Label.style.display = '';
+    } else {
+      s1Label.style.display = activeSeason === 's1' ? '' : 'none';
+      s2Label.style.display = activeSeason === 's2' ? '' : 'none';
+      s3Label.style.display = activeSeason === 's3' ? '' : 'none';
+    }
+  }
+
+  function applyFilters() {
+    const search = searchInput.value.toLowerCase();
+    const type = typeFilter.value;
+    const region = regionFilter.value;
+
+    cards.forEach(card => {
+      const seasons = card.dataset.seasons;
+      const cardType = card.dataset.type;
+      const cardRegion = card.dataset.region;
+      const cardName = card.dataset.name.toLowerCase();
+      const cardDesc = card.querySelector('.event-desc').textContent.toLowerCase();
+
+      const matchesSeason = activeSeason === 'all' || seasons.includes(activeSeason);
+      const matchesType = type === 'all' || cardType === type;
+      const matchesRegion = region === 'all' || cardRegion === region;
+      const matchesSearch = !search || cardName.includes(search) || cardDesc.includes(search);
+
+      card.classList.toggle('hidden', !(matchesSeason && matchesType && matchesRegion && matchesSearch));
+    });
+
+    updateCount();
+    updateSectionLabels();
+    updateTabBadges();
+  }
+
+  function updateTabBadges() {
+    const seasons = ['s1', 's2', 's3'];
+    const search = searchInput.value.toLowerCase();
+    const type = typeFilter.value;
+    const region = regionFilter.value;
+
+    const totalVisible = Array.from(cards).filter(c => {
+      const matchesType = type === 'all' || c.dataset.type === type;
+      const matchesRegion = region === 'all' || c.dataset.region === region;
+      const name = c.dataset.name.toLowerCase();
+      const desc = c.querySelector('.event-desc').textContent.toLowerCase();
+      const matchesSearch = !search || name.includes(search) || desc.includes(search);
+      return matchesType && matchesRegion && matchesSearch;
+    }).length;
+    document.getElementById('badge-all').textContent = totalVisible;
+
+    seasons.forEach(s => {
+      const count = Array.from(cards).filter(c => {
+        const matchesSeason = c.dataset.seasons.includes(s);
+        const matchesType = type === 'all' || c.dataset.type === type;
+        const matchesRegion = region === 'all' || c.dataset.region === region;
+        const name = c.dataset.name.toLowerCase();
+        const desc = c.querySelector('.event-desc').textContent.toLowerCase();
+        const matchesSearch = !search || name.includes(search) || desc.includes(search);
+        return matchesSeason && matchesType && matchesRegion && matchesSearch;
+      }).length;
+      document.getElementById('badge-' + s).textContent = count;
+    });
+  }
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      activeSeason = tab.dataset.season;
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilters);
+  typeFilter.addEventListener('change', applyFilters);
+  regionFilter.addEventListener('change', applyFilters);
+</script>
+
+</body>
+</html>
