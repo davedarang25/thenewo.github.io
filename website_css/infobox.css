@@ -81,7 +81,6 @@
 .article-body a {
   color: var(--gold);
   text-decoration: none;
-  border-bottom: 1px solid var(--gold-dim);
   transition: color 0.2s;
 }
 
@@ -228,7 +227,7 @@
   justify-content: center;
   align-items: center;
   padding: 0.85rem 1rem 0.6rem;
-  background: var(--bg-surface);
+  
   border-bottom: 1px solid var(--border);
 }
 
@@ -247,7 +246,6 @@
   font-style: italic;
   color: var(--text-sec);
   padding: 0.5rem 1rem 0.6rem;
-  background: var(--bg-surface);
   border-bottom: 1px solid var(--border);
 }
 
