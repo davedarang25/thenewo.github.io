@@ -285,6 +285,7 @@
   text-transform: uppercase;
   color: var(--text-dim);
   margin-bottom: 0.15rem;
+  color: currentColor;
 }
 
 .infobox-office-dates {
@@ -316,7 +317,7 @@
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--text-dim);
+  color: var(--text-sec);
   padding-right: 0.5rem;
   line-height: 1.6;
 }

@@ -167,6 +167,7 @@
 
 .infobox-row-key {
   text-align: left;
+  color: currentColor;
 }
 
 .infobox-row-val {
