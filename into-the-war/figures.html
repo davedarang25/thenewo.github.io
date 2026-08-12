@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Figures — Into the War Wiki</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../website_css/index.css">
+<link rel="stylesheet" href="../website_css/figures.css">
+<script src="../website_js/page-preview.js" defer></script>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<header class="topbar">
+  <a href="./website_html/index.html" class="site-logo">
+    <div class="logo-rune">⬡</div>
+    Into the War Wiki
+  </a>
+  <nav>
+    <a href="./homepage.html">Home</a>
+    <a href="./website_html/lore.html">Lore</a>
+    <a href="./website_html/figures.html" class="active">Figures</a>
+    <a href="./website_html/countries.html">Factions</a>
+    <a href="./website_html/events.html">Events</a>
+    <a href=".website_html/community.html">Community</a>
+  </nav>
+  <div class="topbar-search">
+    <span class="search-icon">⌕</span>
+    <input type="text" placeholder="Search the wiki…" />
+  </div>
+</header>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="breadcrumb">
+    <a href="../index.html">Home</a>
+    <span class="breadcrumb-sep">›</span>
+    <span class="breadcrumb-cur">Figures</span>
+  </div>
+  <h1 class="page-title">Figures &amp; <span class="accent">Characters</span></h1>
+  <p class="page-subtitle">
+    Every leader, revolutionary, warlord, and visionary who shaped the New World Order — from Season 1 to Season 3. Including the most popular figures in this wiki.
+  </p>
+</div>
+
+<!-- CONTROLS BAR -->
+<div class="controls-bar">
+  <div class="search-field">
+    <span class="sf-icon">⌕</span>
+    <input type="text" id="figureSearch" placeholder="Search figures…" />
+  </div>
+  <div class="filter-group">
+    <span class="filter-label">Role</span>
+    <select class="filter-select" id="roleFilter">
+      <option value="all">All Roles</option>
+      <option value="head of state">Head of State</option>
+      <option value="head of government">Head of Government</option>
+      <option value="military">Military</option>
+      <option value="diplomat">Diplomat</option>
+      <option value="revolutionary">Revolutionary</option>
+      <option value="scientist">Scientist</option>
+      <option value="politician">Politician</option>
+    </select>
+  </div>
+  <div class="filter-group">
+    <span class="filter-label">Status</span>
+    <select class="filter-select" id="statusFilter">
+      <option value="all">All</option>
+      <option value="alive">Alive</option>
+      <option value="deceased">Deceased</option>
+      <option value="unknown">Unknown</option>
+    </select>
+  </div>
+  <div class="results-count">Showing <span id="countDisplay">18</span> figures</div>
+</div>
+
+<!-- SEASON TABS -->
+<div class="season-tabs-wrap">
+  <div class="season-tabs">
+    <button class="season-tab active" data-season="all">
+      All Seasons
+      <span class="tab-badge" id="badge-all">18</span>
+    </button>
+    <button class="season-tab" data-season="s1">
+      Season 1
+      <span class="tab-badge" id="badge-s1">6</span>
+    </button>
+    <button class="season-tab" data-season="s2">
+      Season 2
+      <span class="tab-badge" id="badge-s2">6</span>
+    </button>
+    <button class="season-tab" data-season="s3">
+      Season 3
+      <span class="tab-badge" id="badge-s3">6</span>
+    </button>
+  </div>
+</div>
+
+<!-- FIGURES GRID -->
+<div class="figures-section">
+  <div id="allGrid">
+
+    <!-- SEASON 1 GROUP -->
+    <div class="season-heading" id="s1-label">Season 1 — Heigthen Tensions (2020–2147)</div>
+    <div class="figures-grid">
+
+      <a href="#" class="figure-card" data-seasons="s1" data-role="head of state" data-status="deceased" data-name="Viktor Harlan">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.15);">
+          <span class="figure-initials">VH</span>
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State · Russia</div>
+          <div class="figure-name">Viktor Harlan</div>
+          <p class="figure-desc">The iron chancellor who triggered the Second Cold War through aggressive territorial expansion in Eastern Europe.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-deceased">Deceased</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="figure-card" data-seasons="s1 s2" data-role="military" data-status="alive" data-name="General Cai Wenzhao">
+        <div class="figure-portrait" style="--portrait-glow:rgba(74,90,139,0.15);">
+          <span class="figure-initials">CW</span>
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Military · China</div>
+          <div class="figure-name">General Cai Wenzhao</div>
+          <p class="figure-desc">Commander of the Pacific Strategic Fleet during the Taiwan Crisis; architect of the South China Sea Doctrine.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="figure-card" data-seasons="s1" data-role="politician" data-status="deceased" data-name="Elena Vasquez">
+        <div class="figure-portrait" style="--portrait-glow:rgba(58,107,92,0.15);">
+          <span class="figure-initials">EV</span>
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Politician · United States</div>
+          <div class="figure-name">Elena Vasquez</div>
+          <p class="figure-desc">First Latina President of the United States. Brokered the Buenos Aires Accord before her assassination in 2031.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-deceased">Deceased</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="figure-card" data-seasons="s1 s2 s3" data-role="revolutionary" data-status="alive" data-name="Adaeze Okonkwo">
+        <div class="figure-portrait" style="--portrait-glow:rgba(201,168,76,0.12);">
+          <span class="figure-initials">AO</span>
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Revolutionary · West African Union</div>
+          <div class="figure-name">Adaeze Okonkwo</div>
+          <p class="figure-desc">Founder of the Pan-African Liberation Front. Rose from rebel commander to first President of the West African Union.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="figure-card" data-seasons="s1" data-role="scientist" data-status="deceased" data-name="Dr. Yusuf Al-Rashid">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+          <span class="figure-initials">YR</span>
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Scientist · Global</div>
+          <div class="figure-name">Dr. Yusuf Al-Rashid</div>
+          <p class="figure-desc">Pioneered the ARIA fusion reactor in 2028. His assassination derailed global clean energy cooperation for a decade.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-deceased">Deceased</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="figure-card" data-seasons="s1 s2" data-role="diplomat" data-status="unknown" data-name="Hiroshi Tanaka">
+        <div class="figure-portrait" style="--portrait-glow:rgba(74,90,139,0.12);">
+          <span class="figure-initials">HT</span>
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Diplomat · Japan</div>
+          <div class="figure-name">Hiroshi Tanaka</div>
+          <p class="figure-desc">Negotiated the Tokyo Partition Agreement. Disappeared during the North Korean collapse of 2038; fate unknown.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-unknown">Unknown</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- SEASON 2 GROUP -->
+    <div class="season-heading" id="s2-label">Season 2 — Great Powers (2022–2201)</div>
+    <div class="figures-grid">
+
+      <a href="baranda.html" class="figure-card" data-seasons="s2" data-role="head of state" data-status="deceased" data-name="President Aichelle Baranda">
+        <div class="figure-portrait" style="--portrait-glow:rgba(201,168,76,0.1);">
+          <img src="../website_image/baranda.jpg" alt="Aichelle Baranda" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State · China (2072 - 2110)</div>
+          <div class="figure-name">President Aichelle Baranda</div>
+          <p class="figure-desc">Former flight attendant a nepo baby and heir to the Baranda dynasty become China's most notorius dictator in modern Chinese history known for massive corruption scandals and the losing side of World War III.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-deceased">Deceased</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="figure-card" data-seasons="s2" data-role="head of state" data-status="deceased" data-name="President Clark Darang I">
+        <div class="figure-portrait" style="--portrait-glow:rgba(58,107,92,0.15);">
+          <img src="../website_image/darang1(s2).jpg" alt="Clark Darang I" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State · United States (2077 - 2109)</div>
+          <div class="figure-name">President Clark David Darang I</div>
+          <p class="figure-desc">The longest serving American president for over three decades, a strongman figurehead in American politics dominated by the 2nd Civil War and World War III.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-deceased">Deceased</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="bawalan.html" class="figure-card" data-seasons="s2" data-role="head of state" data-status="deceased" data-name="President Jayzelle Bawalan">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.12);">
+          <img src="../website_image/bawalan.jpg" alt="Jayzelle Bawalan" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State · China (2128 -2160)</div>
+          <div class="figure-name">President Jayzelle Bawalan</div>
+          <p class="figure-desc">Former police and military general become China's most notorious strongwoman president, known for her Bawalanomics and the scandalous Flirty scandal in China.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-deceased">Deceased</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="darang3(s2).html" class="figure-card" data-seasons="s2" data-role="head of state" data-status="deceased" data-name="President Clark Darang IV">
+        <div class="figure-portrait" style="--portrait-glow:rgba(74,90,139,0.15);">
+         <img src="../website_image/darang(s2).jpg" alt="Clark Darang IV" class="figure-img" style="object-position: 50% 15%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State · United States (2137 - 2161)</div>
+          <div class="figure-name">President Clark David Darang IV</div>
+          <p class="figure-desc">The son of former US President Clark Darang I, known for his stalker president during his two decade term dominated by interwar period, World War Iv and the Fourth Cold War</p>
+          <div class="figure-footer">
+            <span class="figure-status status-deceased">Deceased</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="ambata.html" class="figure-card" data-seasons="s2" data-role="head of government" data-status="deceased" data-name="PM Jude Janssen Ambata">
+        <div class="figure-portrait" style="--portrait-glow:rgba(201,168,76,0.1);">
+          <img src="../website_image/ambata.jpg" alt="Jude Janssen Ambata" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of Government · United Kingdom (2132 - 2157)</div>
+          <div class="figure-name">PM Jude Janssen Ambata</div>
+          <p class="figure-desc">The son of former British prime minister and head of the Ambata dynasty Abel Ambata, become the wartime leader of UK during World War IV.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-deceased">Deceased</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="berdin.html" class="figure-card" data-seasons="s2" data-role="head of state" data-status="deceased" data-name="Empress Jenny Berdin">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+          <img src="../website_image/berdin1.jpg" alt="Jenny Berdin" class="figure-img" style="object-position: 50% 25%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State · Japan (2029 - 2076)</div>
+          <div class="figure-name">Empress Jenny Berdin</div>
+          <p class="figure-desc">Nicknamed the Mouse Girl, the most notorious dictator in modern history because of her involvment in illicit alliance to undermine the American hegemon.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-deceased">Deceased</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="../website_html/dizon.html" class="figure-card" data-seasons="s2" data-role="head of government" data-status="deceased" data-name="Chancellor Krystoff Dizon">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+          <img src="../website_image/dizon.jpg" alt="Jenny Berdin" class="figure-img" style="object-position: 50% 25%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of Government · Germany (2135 - 2165)</div>
+          <div class="figure-name">Chancellor Krystoff Dizon</div>
+          <p class="figure-desc">Former multimedia artist turned politician and became the Federal Chancellor of Germany for three decades.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-deceased">Deceased</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="figure-card" data-seasons="s2" data-role="head of state" data-status="deceased" data-name="President Francois Estrella">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+          <img src="../website_image/estrella.jpg" alt="Francois Estrella" class="figure-img" style="object-position: 50% 10%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State · Philippines (2136 - 2160)</div>
+          <div class="figure-name">President Francois Estrella</div>
+          <p class="figure-desc">Nicknamed "Gov" become the Philippines second longest serving wartime president.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-deceased">Deceased</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="../website_html/villaluz.html" class="figure-card" data-seasons="s2" data-role="head of state" data-status="alive" data-name="President Cesca Villaluz">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+          <img src="../website_image/villaluz.jpg" alt="Cesca Villaluz" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State · European Union (2177 - present)</div>
+          <div class="figure-name">President Cesca Villaluz</div>
+          <p class="figure-desc">The former Federal Chancellor of Germany become Europes's quasi head of state since 2077.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="./bautista.html" class="figure-card" data-seasons="s2" data-role="head of state" data-status="alive" data-name="President Althea Bautista">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+          <img src="../website_image/bautista.jpg" alt="Althea Bautista" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State · Brazil (2174 - 2186)</div>
+          <div class="figure-name">President Althea Bautista</div>
+          <p class="figure-desc">
+            The notorious dictator and wife of deceased president John Dave Tabudlong who ruled Brazil for
+            twelve years from 2174 until 2186 in which concludes the five decade oppressive regime of
+            the Tabudlong couple that started in 2131.
+          </p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="./salvador.html" class="figure-card" data-seasons="s2" data-role="head of state" data-status="alive" data-name="President Eira Salvador">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+          <img src="../website_image/salvador-2186.png" alt="Eira Salvador" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State · Snitchers Russia (2151 - 2191)</div>
+          <div class="figure-name">President Eira Salvador</div>
+          <p class="figure-desc">
+            Eira Salvador aka the Snitcher Queen who aims to control both the Russians and 
+            her subordinates while declaring intentions to join the Berdin Pact that would 
+            lead to the compromising defense vulnerability of the United States including 
+            it’s allies and national interest.
+          </p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="./nodado.html" class="figure-card" data-seasons="s2" data-role="head of state" data-status="deceased" data-name="Tsar John Kim Nodado">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+          <img src="../website_image/nodado.jpg" alt="Eira Salvador" class="figure-img" style="object-position: 50% 40%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State · Nodado Russia (2115 - 2147)</div>
+          <div class="figure-name">Tsar John Kim Nodado</div>
+          <p class="figure-desc">
+            John Kim Nodado was Russia's most notorious neo-tsarist dictator during the early
+            22nd century over mass killings, genocides and inciting international threats.
+          </p>
+          <div class="figure-footer">
+            <span class="figure-status status-deceased">Deceased</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- SEASON 3 GROUP -->
+    <div class="season-heading" id="s3-label">Season 3 — The New Order (2025 – present)</div>
+    <div class="figures-grid">
+
+      <a href="peruda.html" class="figure-card" data-seasons="s3" data-role="head of state" data-status="alive" data-name="President Zenia Peruda">
+        <div class="figure-portrait" style="--portrait-glow:rgba(58,107,92,0.15);">
+           <img src="../website_image/peruda.jpg" alt="Zenia Peruda" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State · China (2068 - present)</div>
+          <div class="figure-name">President Zenia Peruda</div>
+          <p class="figure-desc">The first female Chinese president in modern China, the founding mother of Chinese federalism and Blue communism</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="darang(s3).html" class="figure-card" data-seasons="s3" data-role="head of state" data-status="alive" data-name="President Clark Darang (S3)">
+        <div class="figure-portrait" style="--portrait-glow:rgba(74,90,139,0.15);">
+          <img src="../website_image/darang(s3).jpg" alt="Clark David Darang (S3)" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State · United States (2069 - present)</div>
+          <div class="figure-name">President Clark David Darang (S3)</div>
+          <p class="figure-desc">Former CIA Director and America's longest serving imperial president for over three decades in American history.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="abante.html" class="figure-card" data-seasons="s3" data-role="head of state" data-status="alive" data-name="Tsar Marjinel Abante">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.15);">
+          <img src="../website_image/Official Portrait of Abante, 2101.jpg" alt="Marjinel Abante" class="figure-img" style="object-position: 50% 30%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State · Russia (2078 - present)</div>
+          <div class="figure-name">Tsar Marjinel Abante</div>
+          <p class="figure-desc">Rise to power on 2078 as prime minister, led the Red October coup on 2084 seized power, become Tsar on 2086.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="ratonel.html" class="figure-card" data-seasons="s3" data-role="head of state" data-status="alive" data-name="President Khandle Ratonel">
+        <div class="figure-portrait" style="--portrait-glow:rgba(201,168,76,0.12);">
+          <img src="../website_image/US-Präsident Darang mit dem deutschen Bundespräsidenten Khandle Ratonel, 2099(cropped).jpg" alt="US-Präsident Darang mit dem deutschen Bundespräsidenten Khandle Ratonel, 2099(cropped)" class="figure-img" style="object-position: 50% 15%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State · Germany (2074 - present)</div>
+          <div class="figure-name">President Khandle Ratonel</div>
+          <p class="figure-desc">Formerly Federal Chancellor of Germany from 2074 to 2098, then as Federal President of Germany since 2092, and a Social Democrat.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="casiano.html" class="figure-card" data-seasons="s3" data-role="head of government" data-status="alive" data-name="Chancellor Rizel Casiano">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+           <img src="../website_image/casiano.jpg" alt="Rizel Casiano" class="figure-img" style="object-position: 50% 15%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of Government · Germany (2098 - present)</div>
+          <div class="figure-name">Chancellor Rizel Casiano</div>
+          <p class="figure-desc">The leader of the Christian Democratic Union of Germany the broker of the Bundeskhandle system become the Federal Chancellor of Germany since 2098.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="sisnorio.html" class="figure-card" data-seasons="s3" data-role="head of government" data-status="unknown" data-name="Prime Minister Allen Sisnorio">
+        <div class="figure-portrait" style="--portrait-glow:rgba(90,79,64,0.2);">
+          <img src="../website_image/sisnorio.jpg" alt="Allen Sisnorio" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of Government · Japan (2077 - present)</div>
+          <div class="figure-name">PM Allen Sisnorio</div>
+          <p class="figure-desc">A skinny politician turned strongman politician becoming the longest serving prime minister of Japan.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="../website_html/ditan.html" class="figure-card" data-seasons="s3" data-role="politician" data-status="alive" data-name="Vice President Julius Miguel Ditan II">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+          <img src="../website_image/ditan.jpg" alt="Julius Miguel Ditan II" class="figure-img" style="object-position: 50% 5%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Politician · United States (2093 - present)</div>
+          <div class="figure-name">Vice President Julius Miguel Ditan II</div>
+          <p class="figure-desc">The son of former US Vice President Julius Miguel Ditan Sr also served Darang's first presidency, also served Darang's wartime president since 2093.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="tagab.html" class="figure-card" data-seasons="s3" data-role="head of state" data-status="deceased" data-name="President Mark Tagab">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+           <img src="../website_image/tagab.jpg" alt="Mark Tagab" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State · Russia (2060 - 2084)</div>
+          <div class="figure-name">President Mark Tagab</div>
+          <p class="figure-desc">Considered to be Russia's last president in post-Soviet era and enabling act to the rise of Thirst Trappers on 2084 leading to his downfall.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-deceased">Deceased</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="../website_html/arguelles.html" class="figure-card" data-seasons="s3" data-role="politician" data-status="alive" data-name="President Razmir Arguelles">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+          <img src="../website_image/arguelles.jpg" alt="Razmir Arguelles" class="figure-img" style="object-position: 50% 10%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State and Politician· Germany (2082 - 2092)</div>
+          <div class="figure-name">President Razmir Arguelles</div>
+          <p class="figure-desc">The first Federal Chancellor to be elected as the Federal President of Germany from 2082 to 2092, then become a respectable politician in German politics.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-deceased">Deceased</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="figure-card" data-seasons="s3" data-role="diplomat" data-status="alive" data-name="President Arcell Hadlacon">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+          <img src="../website_image/sir_arcell.jpg" alt="Razmir Arguelles" class="figure-img" style="object-position: 50% 10%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State and Diplomat · Philippines (2088 - present)</div>
+          <div class="figure-name">President and Diplomat Arcell Hadlacon</div>
+          <p class="figure-desc">The renowed Philippine president to respectable diplomat championing the foreign affairs of the Philippines at the global stage.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="figure-card" data-seasons="s3" data-role="politician" data-status="alive" data-name="Commissioner Theophilus Nueva">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+          <img src="../website_image/nueva.jpg" alt="Theophilus Nueva" class="figure-img" style="object-position: 50% 10%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Politician and Diplomat · France (2091 - present)</div>
+          <div class="figure-name">Commissioner Theophilus Nueva</div>
+          <p class="figure-desc">The former president of France who served for 15 years including 2067 to 2077 then 2082 to 2087, and elected the President of the European Commissioner since 2091.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="../website_html/tablac.html" class="figure-card" data-seasons="s3" data-role="politician" data-status="alive" data-name="Prime Minister Novy Tablac">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+          <img src="../website_image/tablac.jpg" alt="Novy Tablac" class="figure-img" style="object-position: 50% 25%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of Government · United Kingdom (2071 - 2095)</div>
+          <div class="figure-name">PM Novy Tablac</div>
+          <p class="figure-desc">Nicknamed the leftist Margaret Tretcher, Tablac served as the Prime Minister of the United Kingdom under Labour Party in two 10 years (2071 - 2081, 2084 - 2095) during wartime term until her removal on 2095.</p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="../website_html/encila.html" class="figure-card" data-seasons="s3" data-role="head of state" data-status="alive" data-name="President Meriah Encila">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+          <img src="../website_image/US-Präsident Darang mit dem deutschen Marjispräsidenten Meriah Encila, 2099(cropped).jpg" alt="Meriah Encila" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Head of State · Marjinel Germany (2093 - present)</div>
+          <div class="figure-name">President Meriah Encila</div>
+          <p class="figure-desc">
+            The head of state of the Marjinelist German Republic since 2093 under the Tsar.
+            And former opposition leader during the Unified era and party leader of the
+            German National Thirst Trappers Party.
+          </p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="../website_html/gallardo.html" class="figure-card" data-seasons="s3" data-role="military dictator" data-status="alive" data-name="Military Dictator Joshua Gallardo">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+          <img src="../website_image/Gallardo-Offical-Portrait-2100.png" alt="Joshua Gallardo" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Military Dictator · Brazil (2078 - present)</div>
+          <div class="figure-name">Military Dictator Joshua Gallardo</div>
+          <p class="figure-desc">
+            The military dictator of Brazil for over two decades. He was a former military general 
+            and a strongman politician who seized power on 2078 after the death of former 
+            president Unnamed. He is the founder of the Kupal ideology a masculine counterpart
+            of Thirst Trappism ideology of Marjinel Abante.
+          </p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="../website_html/pepito.html" class="figure-card" data-seasons="s3" data-role="military dictator" data-status="alive" data-name="President Marl Pepito">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+          <img src="../website_image/pepito.jpg" alt="Marl Pepito" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">President · France (2087 - present)</div>
+          <div class="figure-name">President Marl Pepito</div>
+          <p class="figure-desc">
+            The president of France since 2087. He was a former military general 
+            and a strongman politician who was elected as President of France defeating
+            incumbent president Theophilus Nueva. and the longest serving president of the
+            Fifth French Republic.
+          </p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="../website_html/montorio.html" class="figure-card" data-seasons="s3" data-role="head of government" data-status="alive" data-name="Prime Minister JJ Montorio">
+        <div class="figure-portrait" style="--portrait-glow:rgba(139,26,26,0.1);">
+          <img src="../website_image/montorio.jpg" alt="Marl Pepito" class="figure-img" style="object-position: 50% 20%;">
+        </div>
+        <div class="figure-body">
+          <div class="figure-role">Prime Minister · Canada (2081 - present)</div>
+          <div class="figure-name">Prime Minister JJ Montorio</div>
+          <p class="figure-desc">
+            
+          </p>
+          <div class="figure-footer">
+            <span class="figure-status status-alive">Alive</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- EMPTY STATE -->
+  <div class="empty-state" id="emptyState">
+    <div class="empty-icon">⬡</div>
+    <p>No figures match your search</p>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">TNWO Wiki</div>
+  <div class="footer-links">
+    <a href="#">About</a>
+    <a href="#">Rules</a>
+    <a href="#">Contact</a>
+    <a href="#">Discord</a>
+  </div>
+  <div class="footer-copy">The New World Order — a futurist series by RugbyBoy. Fan wiki.</div>
+</footer>
+
+<script>
+  const tabs = document.querySelectorAll('.season-tab');
+  const cards = document.querySelectorAll('.figure-card');
+  const searchInput = document.getElementById('figureSearch');
+  const roleFilter = document.getElementById('roleFilter');
+  const statusFilter = document.getElementById('statusFilter');
+  const countDisplay = document.getElementById('countDisplay');
+  const emptyState = document.getElementById('emptyState');
+  const s1Label = document.getElementById('s1-label');
+  const s2Label = document.getElementById('s2-label');
+  const s3Label = document.getElementById('s3-label');
+
+  let activeSeason = 'all';
+
+  function getVisibleCards() {
+    return Array.from(cards).filter(c => !c.classList.contains('hidden'));
+  }
+
+  function updateCount() {
+    const visible = getVisibleCards().length;
+    countDisplay.textContent = visible;
+    emptyState.classList.toggle('visible', visible === 0);
+  }
+
+  function updateSectionLabels() {
+    const anyS1 = Array.from(cards).some(c => !c.classList.contains('hidden') && c.dataset.seasons.includes('s1'));
+    const anyS2 = Array.from(cards).some(c => !c.classList.contains('hidden') && c.dataset.seasons.includes('s2') && !c.dataset.seasons.includes('s1'));
+    const anyS3 = Array.from(cards).some(c => !c.classList.contains('hidden') && c.dataset.seasons.includes('s3') && !c.dataset.seasons.includes('s1') && !c.dataset.seasons.includes('s2'));
+    // Simplified: just show/hide labels based on whether any card in that visual group is visible
+    // Since cards are in fixed DOM order, we hide labels when activeSeason filters them away
+    if (activeSeason === 'all') {
+      s1Label.style.display = '';
+      s2Label.style.display = '';
+      s3Label.style.display = '';
+    } else {
+      s1Label.style.display = activeSeason === 's1' ? '' : 'none';
+      s2Label.style.display = activeSeason === 's2' ? '' : 'none';
+      s3Label.style.display = activeSeason === 's3' ? '' : 'none';
+    }
+  }
+
+  function applyFilters() {
+    const search = searchInput.value.toLowerCase();
+    const role = roleFilter.value;
+    const status = statusFilter.value;
+
+    cards.forEach(card => {
+      const seasons = card.dataset.seasons;
+      const cardRole = card.dataset.role;
+      const cardStatus = card.dataset.status;
+      const cardName = card.dataset.name.toLowerCase();
+      const cardDesc = card.querySelector('.figure-desc').textContent.toLowerCase();
+
+      const matchesSeason = activeSeason === 'all' || seasons.includes(activeSeason);
+      const matchesRole = role === 'all' || cardRole === role;
+      const matchesStatus = status === 'all' || cardStatus === status;
+      const matchesSearch = !search || cardName.includes(search) || cardDesc.includes(search);
+
+      card.classList.toggle('hidden', !(matchesSeason && matchesRole && matchesStatus && matchesSearch));
+    });
+
+    updateCount();
+    updateSectionLabels();
+    updateTabBadges();
+  }
+
+  function updateTabBadges() {
+    const seasons = ['s1', 's2', 's3'];
+    const search = searchInput.value.toLowerCase();
+    const role = roleFilter.value;
+    const status = statusFilter.value;
+
+    // all badge
+    const totalVisible = Array.from(cards).filter(c => {
+      const matchesRole = role === 'all' || c.dataset.role === role;
+      const matchesStatus = status === 'all' || c.dataset.status === status;
+      const name = c.dataset.name.toLowerCase();
+      const desc = c.querySelector('.figure-desc').textContent.toLowerCase();
+      const matchesSearch = !search || name.includes(search) || desc.includes(search);
+      return matchesRole && matchesStatus && matchesSearch;
+    }).length;
+    document.getElementById('badge-all').textContent = totalVisible;
+
+    seasons.forEach(s => {
+      const count = Array.from(cards).filter(c => {
+        const matchesSeason = c.dataset.seasons.includes(s);
+        const matchesRole = role === 'all' || c.dataset.role === role;
+        const matchesStatus = status === 'all' || c.dataset.status === status;
+        const name = c.dataset.name.toLowerCase();
+        const desc = c.querySelector('.figure-desc').textContent.toLowerCase();
+        const matchesSearch = !search || name.includes(search) || desc.includes(search);
+        return matchesSeason && matchesRole && matchesStatus && matchesSearch;
+      }).length;
+      document.getElementById('badge-' + s).textContent = count;
+    });
+  }
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      activeSeason = tab.dataset.season;
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilters);
+  roleFilter.addEventListener('change', applyFilters);
+  statusFilter.addEventListener('change', applyFilters);
+</script>
+
+</body>
+</html>
