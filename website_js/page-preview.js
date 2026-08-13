@@ -22,14 +22,14 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>
         ${
           imgSrc 
-            ? `<div class="wiki-preview-img-wrap"><img src="${encodeURI(imgSrc)}" alt="${escapeHTML(title)}"></div>` 
+            ? `<div class="wiki-preview-img-wrap"><img src="${escapeHTML(imgSrc)}" referrerpolicy="no-referrer" alt="${escapeHTML(title)}"></div>` 
             : ""
         }
       `;
 
       // Calculate position relative to target link
       const rect = link.getBoundingClientRect();
-      const cardWidth = 480; // Matches your updated CSS card width
+      const cardWidth = 480; // Matches your CSS card width
       
       // Calculate desired left offset
       let leftPos = rect.left + window.scrollX - 20;
