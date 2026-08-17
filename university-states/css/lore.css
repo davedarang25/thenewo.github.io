@@ -1,0 +1,170 @@
+/* Dark Fantasy / Futurist Card Palette */
+.wiki-preview-card {
+  position: absolute;
+  width: 480px; /* Increased overall card width */
+  background: #121418;
+  border: 1px solid #c5a059;
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.85);
+  z-index: 9999;
+  display: flex;
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  transform: translateY(6px);
+
+  /* ─── FADE OUT (Hidden State) ─── */
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(10px) scale(0.98); /* Slightly lower and scaled down */
+
+  /* Smooth transition for fade out */
+  transition: 
+    opacity 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    visibility 0.25s step-end; /* Delays visibility toggle until opacity finishes fading out */
+}
+
+.wiki-preview-card.is-active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.wiki-preview-body {
+  padding: 1.15rem; /* Expanded padding for clean spacing */
+  flex: 1;
+}
+
+.wiki-preview-title {
+  font-family: 'Cinzel', serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #c5a059;
+  margin-bottom: 0.45rem;
+  line-height: 1.3;
+}
+
+.wiki-preview-desc {
+  font-family: 'Crimson Pro', serif;
+  font-size: 0.95rem;
+  color: #d1d5db;
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.wiki-preview-img-wrap {
+  width: 120px;          /* Or whatever size fits your design */
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wiki-preview-img-wrap img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.wiki-preview-card.is-active {
+  /* ─── FADE IN (Visible State) ─── */
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0) scale(1); /* Floats smoothly up to original position */
+
+  /* Smooth transition for fade in */
+  transition: 
+    opacity 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    visibility 0s linear; /* Immediately makes it visible when appearing */
+}
+
+.wiki-preview-card.is-active {
+  /* ─── FADE IN (Visible State) ─── */
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0) scale(1); /* Floats smoothly up to original position */
+
+  /* Smooth transition for fade in */
+  transition: 
+    opacity 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    visibility 0s linear; /* Immediately makes it visible when appearing */
+}
+
+/* ─── LORE PAGE SPECIFIC STYLES ─── */
+.lore-page {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.page-header {
+  max-width: 1280px;
+  margin: 0 auto 4rem;
+  padding: 0 3rem;
+}
+
+.page-title {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--text-prim);
+  margin-bottom: 1rem;
+}
+
+.page-title .accent { color: var(--gold); }
+
+.page-subtitle {
+  font-size: 1.2rem;
+  color: var(--text-sec);
+  font-style: italic;
+  max-width: 600px;
+}
+
+.lore-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+/* Ensure the links behave like cards */
+.lore-entry {
+  display: block;
+  text-decoration: none;
+  background: var(--bg-card);
+  padding: 2rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  transition: border-color 0.2s;
+}
+
+/* Maintain hover effects and link colors */
+.lore-entry:hover {
+  border-color: var(--gold-dim);
+}
+
+.lore-entry h3 {
+  color: var(--text-prim); /* Ensures the link doesn't turn blue/default */
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem;
+}
+
+.lore-entry p {
+  color: var(--text-sec);
+  font-size: 1rem;
+  line-height: 1.6;
+}
