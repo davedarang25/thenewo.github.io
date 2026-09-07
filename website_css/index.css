@@ -731,6 +731,83 @@ h1 .accent { color: var(--gold); }
   color: var(--gold);
 }
 
+/* ─── CUSTOM TABLE WITH COLSPAN & ROWSPAN ─── */
+.wiki-table-container {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  border: 1px solid var(--border-bright, #c5a059);
+  border-radius: 4px;
+  background: var(--bg-card, #798396);
+}
+
+.wiki-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-body, 'Crimson Pro', serif);
+  font-size: 0.9rem;
+  color: var(--text-sec, #d1d5db);
+  text-align: left;
+}
+
+.wiki-table th,
+.wiki-table td {
+  padding: 0.65rem 0.9rem;
+  border: 1px solid rgba(197, 160, 89, 0.2); /* Soft gold gridlines */
+  vertical-align: middle;
+}
+
+.wiki-table th {
+  font-family: var(--font-display, 'Cinzel', serif);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold, #c5a059);
+  background: var(--bg-surface, rgba(0, 0, 0, 0.25));
+}
+
+.wiki-table-header-main {
+  text-align: center;
+  font-size: 0.85rem;
+  padding: 0.85rem;
+  background: var(--bg-surface, rgba(0, 0, 0, 0.4));
+  border-bottom: 2px solid var(--border, #c5a059);
+}
+
+.wiki-table tr:hover {
+  background: rgba(197, 160, 89, 0.05); /* Subtle highlight on hover */
+}
+
+.wiki-table a {
+  color: var(--gold, #c5a059);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.wiki-table a:hover {
+  color: var(--gold-light, #e6ca85);
+}
+
+/* ─── TABLE PHOTO / PORTRAIT STYLES ─── */
+.wiki-table td.wiki-table-portrait {
+  width: 90px;
+  text-align: center;
+  vertical-align: middle;
+  padding: 0.5rem;
+}
+
+.wiki-table-img {
+  width: 75px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 3px;
+  border: 1px solid var(--border-bright, #c5a059);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  object-fit: cover;
+}
+
 /* ─── FOOTER ─── */
 footer {
   border-top: 1px solid var(--border);
