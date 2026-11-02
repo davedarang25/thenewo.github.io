@@ -782,7 +782,7 @@
     margin-bottom: 1.5rem;
   }
 
-  .infobox-portrait img { width: 160px; }
+  .infobox-portrait img { width: 260px; }
   .infobox-row { grid-template-columns: 80px 1fr; font-size: 0.8rem; }
   .infobox-row-key { font-size: 0.55rem; }
   .infobox-row-val { font-size: 0.8rem; }
