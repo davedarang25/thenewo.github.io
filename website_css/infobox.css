@@ -291,7 +291,7 @@
 .infobox {
   grid-column: 2;
   grid-row: 2;
-  width: 100%;
+  width: 110%;
   background: var(--bg-card);
   border: 1px solid var(--border-bright);
   border-radius: 6px;
