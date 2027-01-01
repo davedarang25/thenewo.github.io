@@ -287,6 +287,133 @@
   }
 }
 
+/* ─── MULTI-PHOTO FIGURE GROUP (two or more photos in one box) ─── */
+/*
+  Use this when several photos share one frame, like the
+  President / Chancellor box on Wikipedia.
+  The single-photo styles above (.article-figure-portrait /
+  .article-figure-landscape) are unchanged.
+
+  <figure class="article-figure-group float-right" style="--cols:2; width:340px;">
+    <div class="article-figure-item">
+      <img src="../website_image/a.png" alt="Name A">
+      <figcaption>
+        <a href="#">Name A</a>
+        <span class="figure-role">President</span>
+      </figcaption>
+    </div>
+    <div class="article-figure-item">
+      <img src="../website_image/b.png" alt="Name B">
+      <figcaption>
+        <a href="#">Name B</a>
+        <span class="figure-role">Chancellor</span>
+      </figcaption>
+    </div>
+  </figure>
+
+  - Set --cols to the number of photos per row (2, 3, 4...).
+  - Use float-left or float-right, same as single figures.
+  - Override the total box width with style="width:Npx".
+  - A group-wide caption is optional: add
+    <figcaption class="article-figure-group-caption">Text</figcaption>
+    as the last child.
+*/
+
+.article-figure-group {
+  --cols: 2;
+  display: grid;
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  gap: 0.4rem;
+  width: 340px;
+  padding: 0.4rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-bright);
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+}
+
+.article-figure-group.float-left {
+  float: left;
+  margin: 0.25rem 1.5rem 1rem 0;
+  clear: left;
+}
+
+.article-figure-group.float-right {
+  float: right;
+  margin: 0.25rem 0 1rem 1.5rem;
+  clear: right;
+}
+
+/* Each photo + its own caption */
+.article-figure-item {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.article-figure-item img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border: 1px solid var(--border-bright);
+  filter: grayscale(15%);
+}
+
+/* Per-photo caption: centered name + role under the photo */
+.article-figure-item figcaption {
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  line-height: 1.4;
+  text-align: center;
+  color: var(--text-sec);
+  padding: 0.5rem 0.2rem 0.3rem;
+}
+
+.article-figure-item figcaption a {
+  display: block;
+  color: var(--gold);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.article-figure-item figcaption a:hover { color: var(--gold-light); }
+
+.article-figure-item .figure-role {
+  display: block;
+  font-style: italic;
+  color: var(--text-sec);
+}
+
+/* Optional caption spanning the whole group */
+.article-figure-group-caption {
+  grid-column: 1 / -1;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-style: italic;
+  color: var(--text-sec);
+  padding: 0.45rem 0.6rem;
+  line-height: 1.45;
+  background: var(--bg-surface);
+  border-top: 1px solid var(--border);
+}
+
+/* ── Responsive: group goes full width, photos stay side by side ── */
+@media (max-width: 900px) {
+  .article-figure-group.float-left,
+  .article-figure-group.float-right {
+    float: none;
+    margin: 0 auto 1.5rem;
+    width: 100% !important;
+    max-width: 440px;
+  }
+}
+
+@media (max-width: 480px) {
+  .article-figure-group { gap: 0.3rem; padding: 0.3rem; }
+  .article-figure-item figcaption { font-size: 0.74rem; }
+}
+
 /* ─── INFOBOX (right column) ─── */
 .infobox {
   grid-column: 2;
